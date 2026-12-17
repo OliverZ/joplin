@@ -3,6 +3,7 @@ import PerformanceLogger from '@joplin/lib/PerformanceLogger';
 PerformanceLogger.onAppStartBegin();
 
 import setupQuickActions from './setupQuickActions';
+import setupSiriCapture from './services/siriCapture/setupSiriCapture';
 import AlarmService from '@joplin/lib/services/AlarmService';
 import Alarm from '@joplin/lib/models/Alarm';
 import time from '@joplin/lib/time';
@@ -335,6 +336,7 @@ class AppComponent extends React.Component<AppComponentProps, AppComponentState>
 
 	private lastSyncStarted_ = false;
 	private quickActionShortcutListener_: EmitterSubscription|undefined;
+	private disposeSiriCapture_: (()=> void)|undefined;
 	private unsubscribeScreenWidthChangeHandler_: EmitterSubscription|undefined;
 	private unsubscribeNetInfoHandler_: NetInfoSubscription|undefined;
 	private unsubscribeNewShareListener_: UnsubscribeShareListener|undefined;
@@ -504,6 +506,15 @@ class AppComponent extends React.Component<AppComponentProps, AppComponentState>
 		}
 
 		this.urlOpenListener_ = Linking.addEventListener('url', this.handleOpenURL_);
+		this.disposeSiriCapture_ = setupSiriCapture(() => {
+			const state = store.getState();
+			return {
+				ready: state.appState === 'ready' && !state.syncStarted && RNAppState.currentState !== 'background' && state.route.routeName !== 'ProfileSwitcher',
+				unlocked: state.biometricsDone,
+				profileId: state.profileConfig?.currentProfileId ?? '',
+				openNoteId: state.route.routeName === 'Note' ? state.route.noteId ?? state.selectedNoteIds?.[0] ?? '*' : '',
+			};
+		});
 		// A new activity can remount this component with biometrics already done.
 		// Its native share event may have arrived before the ShareExtension listener was attached.
 		if (this.props.biometricsDone) {
@@ -556,6 +567,7 @@ class AppComponent extends React.Component<AppComponentProps, AppComponentState>
 	}
 
 	public componentWillUnmount() {
+		this.disposeSiriCapture_?.();
 		if (this.appStateChangeListener_) {
 			this.appStateChangeListener_.remove();
 			this.appStateChangeListener_ = null;

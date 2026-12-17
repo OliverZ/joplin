@@ -7,6 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		51A1C0010000000000000001 /* SiriCaptureStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A1C0010000000000000011 /* SiriCaptureStore.swift */; };
+		51A1C0010000000000000002 /* JoplinSiriCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A1C0010000000000000012 /* JoplinSiriCapture.swift */; };
+		51A1C0010000000000000003 /* JoplinSiriCapture.m in Sources */ = {isa = PBXBuildFile; fileRef = 51A1C0010000000000000013 /* JoplinSiriCapture.m */; };
+		51A1C0010000000000000004 /* JoplinSiriIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A1C0010000000000000014 /* JoplinSiriIntents.swift */; };
+		51A1C0010000000000000005 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 51A1C0010000000000000021 /* Localizable.strings */; };
+		51A1C0010000000000000006 /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 51A1C0010000000000000022 /* AppShortcuts.strings */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		2F4891ED2DDDE04E0089027D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F4891EC2DDDE04E0089027D /* AppDelegate.swift */; };
 		3C1EEAE3305E1BE30018D57C /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1EEAE2305E1BE30018D57C /* SceneDelegate.swift */; };
@@ -53,6 +59,14 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		51A1C0010000000000000011 /* SiriCaptureStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SiriCaptureStore.swift; path = SiriCapture/Sources/SiriCaptureCore/SiriCaptureStore.swift; sourceTree = "<group>"; };
+		51A1C0010000000000000012 /* JoplinSiriCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoplinSiriCapture.swift; sourceTree = "<group>"; };
+		51A1C0010000000000000013 /* JoplinSiriCapture.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JoplinSiriCapture.m; sourceTree = "<group>"; };
+		51A1C0010000000000000014 /* JoplinSiriIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoplinSiriIntents.swift; sourceTree = "<group>"; };
+		51A1C0010000000000000031 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = SiriCapture/en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		51A1C0010000000000000032 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = SiriCapture/de.lproj/Localizable.strings; sourceTree = "<group>"; };
+		51A1C0010000000000000033 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = SiriCapture/en.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		51A1C0010000000000000034 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = SiriCapture/de.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		008F07F21AC5B25A0029DE68 /* main.jsbundle */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = main.jsbundle; sourceTree = "<group>"; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00E356F21AD99517003FC87E /* JoplinTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JoplinTests.m; sourceTree = "<group>"; };
@@ -144,6 +158,12 @@
 		13B07FAE1A68108700A75B9A /* Joplin */ = {
 			isa = PBXGroup;
 			children = (
+				51A1C0010000000000000011 /* SiriCaptureStore.swift */,
+				51A1C0010000000000000012 /* JoplinSiriCapture.swift */,
+				51A1C0010000000000000013 /* JoplinSiriCapture.m */,
+				51A1C0010000000000000014 /* JoplinSiriIntents.swift */,
+				51A1C0010000000000000021 /* Localizable.strings */,
+				51A1C0010000000000000022 /* AppShortcuts.strings */,
 				3C1EEAE2305E1BE30018D57C /* SceneDelegate.swift */,
 				2F4891EC2DDDE04E0089027D /* AppDelegate.swift */,
 				AE7945E6259C9AEE00051BE2 /* Joplin.entitlements */,
@@ -339,6 +359,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
+				de,
 				Base,
 			);
 			mainGroup = 83CBB9F61A601CBA00E9B192;
@@ -358,6 +379,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51A1C0010000000000000005 /* Localizable.strings in Resources */,
+				51A1C0010000000000000006 /* AppShortcuts.strings in Resources */,
 				BAD33BAD2BE9A08300E9F46A /* PrivacyInfo.xcprivacy in Resources */,
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
@@ -570,6 +593,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51A1C0010000000000000001 /* SiriCaptureStore.swift in Sources */,
+				51A1C0010000000000000002 /* JoplinSiriCapture.swift in Sources */,
+				51A1C0010000000000000003 /* JoplinSiriCapture.m in Sources */,
+				51A1C0010000000000000004 /* JoplinSiriIntents.swift in Sources */,
 				2F4891ED2DDDE04E0089027D /* AppDelegate.swift in Sources */,
 				4C036D13E81D8DB9640B0DC1 /* ExpoModulesProvider.swift in Sources */,
 				3C1EEAE3305E1BE30018D57C /* SceneDelegate.swift in Sources */,
@@ -607,6 +634,18 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
+		51A1C0010000000000000021 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (51A1C0010000000000000031 /* en */, 51A1C0010000000000000032 /* de */, );
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		51A1C0010000000000000022 /* AppShortcuts.strings */ = {
+			isa = PBXVariantGroup;
+			children = (51A1C0010000000000000033 /* en */, 51A1C0010000000000000034 /* de */, );
+			name = AppShortcuts.strings;
+			sourceTree = "<group>";
+		};
 		AE82E4AD2599FA3A0013551B /* MainInterface.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (

@@ -674,7 +674,7 @@ class BaseModel {
 				this.userSideValidation(o);
 			}
 
-			let queries = [];
+			let queries = options.previousQueries ? options.previousQueries.slice() : [];
 			const saveQuery = this.saveQuery(o, options);
 			const modelId = saveQuery.id;
 

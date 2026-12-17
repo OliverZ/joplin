@@ -48,6 +48,7 @@ export interface SaveOptions {
 	fields?: string[];
 	userSideValidation?: boolean;
 	nextQueries?: SqlQuery[];
+	previousQueries?: SqlQuery[];
 	autoTimestamp?: boolean;
 	provisional?: boolean;
 	ignoreProvisionalFlag?: boolean;

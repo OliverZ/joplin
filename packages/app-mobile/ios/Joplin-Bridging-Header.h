@@ -4,3 +4,4 @@
 
 #import <RNCPushNotificationIOS.h>
 #import "RNQuickActionManager.h"
+#import <React/RCTBridgeModule.h>

@@ -1,6 +1,6 @@
 # Proposal: Siri capture through iOS App Intents
 
-Status: design only. No native implementation, project-file integration, build, or device testing is included in this commit.
+Status: original design. The `feature/ios-siri-shortcuts` branch now includes an implementation described in [IMPLEMENTATION.md](IMPLEMENTATION.md), with explicit limits and validation requirements. This document retains the broader original design for context.
 
 ## Outcome and scope
 

@@ -1087,6 +1087,9 @@ packages/app-mobile/services/e2ee/RSA.react-native.web.js
 packages/app-mobile/services/e2ee/crypto.js
 packages/app-mobile/services/plugins/PlatformImplementation.js
 packages/app-mobile/services/profiles/index.js
+packages/app-mobile/services/siriCapture/CaptureRunner.test.js
+packages/app-mobile/services/siriCapture/CaptureRunner.js
+packages/app-mobile/services/siriCapture/setupSiriCapture.js
 packages/app-mobile/services/voiceTyping/VoiceTyping.js
 packages/app-mobile/services/voiceTyping/utils/unzip.android.js
 packages/app-mobile/services/voiceTyping/utils/unzip.js
@@ -1605,6 +1608,8 @@ packages/lib/models/BaseItem.js
 packages/lib/models/ChatConversation.test.js
 packages/lib/models/ChatConversation.js
 packages/lib/models/ChatMessage.js
+packages/lib/models/ExternalNoteCapture.test.js
+packages/lib/models/ExternalNoteCapture.js
 packages/lib/models/Folder.publishing.test.js
 packages/lib/models/Folder.sharing.test.js
 packages/lib/models/Folder.test.js
